@@ -1,0 +1,16 @@
+# Core
+langchain==0.0.286
+duckdb==0.8.1
+pydantic==2.2.1
+apache-beam==2.51.0
+fastapi==0.103.1
+httpx[cli]==0.25.1
+
+# Testing
+pytest==7.4.0
+pytest-cov==4.1.0
+
+# Dev Tools
+black==23.9.1
+ruff==0.0.290
+mypy==1.5.1
